@@ -1,0 +1,36 @@
+// ヘッダーのスタイル
+@use "../base/_variables" as vars;
+
+.header {
+  padding: vars.$header-padding;
+  background-color: vars.$header-bg-color;
+  &__menu {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+  &__logo {
+    font-size: 1.6rem;
+    font-weight: bold;
+    &-text {
+      background-color: vars.$logo-bg-color;
+      color: vars.$header-color;
+    }
+    &-text {
+      padding: 0.1rem 1.2rem;
+    }
+  }
+  &__list {
+    display: flex;
+    flex-direction: row;
+  }
+  &__item {
+    padding: 10px 16px;
+    font-size: vars.$header-menu-size;
+    transition: opacity 0.1s ease;
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+}

@@ -1,0 +1,96 @@
+// ページ固有のスタイル
+@use "../base/_variables" as vars;
+@use "../base/mixins" as mix;
+
+.keyvisual {
+  margin-bottom: vars.$section-margin;
+  &__img {
+    padding: vars.$keyvisual-area;
+    background: url(../img/1920x600.png) no-repeat center/cover;
+    @include mix.mq(sp) {
+      padding: vars.$sp-keyvisual-area;
+    }
+  }
+}
+
+// 疑似要素は通常の@extendが使用できないので
+// %(プレースホルダー)を利用して@mixinのように使う
+%title-after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 1px;
+  background-color: #000;
+}
+
+.about {
+  margin-bottom: vars.$section-margin;
+  &__title {
+    font-size: vars.$section-title-size;
+    width: fit-content;
+    margin-bottom: 50px;
+    &::after {
+      @extend %title-after;
+    }
+  }
+  &__card {
+    margin: 0 auto;
+    max-width: 530px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    @include mix.mq(sp) {
+      flex-direction: column;
+      max-width: 300px;
+    }
+  }
+  &__img {
+    align-self: center;
+    margin-right: 20px;
+    border-radius: 50%;
+  }
+  &__name {
+    padding: vars.$card-padding;
+    font-size: 1rem;
+  }
+  &__text {
+    font-size: vars.$text-size;
+  }
+}
+
+.bicycle {
+  margin-bottom: vars.$section-margin;
+  &__title {
+    @extend .about__title;
+    &::after {
+      @extend %title-after;
+    }
+  }
+  &__list {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+    @include mix.mq(sp) {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+  &__item {
+    flex: 1 1 30%;
+  }
+  &__img {
+    max-width: 100%;
+    display: block;
+    @include mix.mq(sp) {
+      flex: 1 1 95%;
+    }
+  }
+  &__card-title {
+    padding: vars.$card-padding;
+    @extend .about__name;
+  }
+  &__text {
+    font-size: vars.$text-size;
+  }
+}

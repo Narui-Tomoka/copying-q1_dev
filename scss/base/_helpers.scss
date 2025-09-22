@@ -1,0 +1,12 @@
+// innerなど、全体に共通で使用する補助的なユーティリティ
+@use "./variables" as vars;
+.inner {
+  max-width: vars.$inner-width;
+  padding: 0 3%;
+  margin: 0 auto;
+}
+
+.center {
+  text-align: center;
+  margin: 0 auto;
+}

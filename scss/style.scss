@@ -1,0 +1,18 @@
+// 全てのscssファイルを読み込む
+
+// base
+@use "base/base";
+@use "base/helpers";
+@use "base/mixins";
+@use "base/variables";
+
+// components
+@use "components/button";
+@use "components/menu";
+
+// layout
+@use "layout/footer";
+@use "layout/header";
+
+// pages
+@use "pages/home";

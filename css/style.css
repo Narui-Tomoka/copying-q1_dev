@@ -1,0 +1,178 @@
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+}
+
+h1 {
+  margin: 0;
+}
+
+h3 {
+  margin: 0;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  color: #000;
+  text-decoration: none;
+}
+
+p {
+  margin: 0;
+}
+
+.inner {
+  max-width: 850px;
+  padding: 0 3%;
+  margin: 0 auto;
+}
+
+.center {
+  text-align: center;
+  margin: 0 auto;
+}
+
+.footer {
+  padding-top: 30px;
+}
+.footer__copy {
+  font-size: 0.5em;
+  padding-bottom: 10px;
+}
+
+.header {
+  padding: 8px 20px;
+  background-color: #fff;
+}
+.header__menu {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.header__logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+.header__logo-text {
+  background-color: #333;
+  color: #fff;
+}
+.header__logo-text {
+  padding: 0.1rem 1.2rem;
+}
+.header__list {
+  display: flex;
+  flex-direction: row;
+}
+.header__item {
+  padding: 10px 16px;
+  font-size: 0.9rem;
+  transition: opacity 0.1s ease;
+}
+.header__item:hover {
+  opacity: 0.7;
+}
+
+.keyvisual {
+  margin-bottom: 100px;
+}
+.keyvisual__img {
+  padding: 300px 0px;
+  background: url(../img/1920x600.png) no-repeat center/cover;
+}
+@media screen and (max-width: 600px) {
+  .keyvisual__img {
+    padding: 460px 0px;
+  }
+}
+
+.about__title::after,
+.bicycle__title::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 1px;
+  background-color: #000;
+}
+
+.about {
+  margin-bottom: 100px;
+}
+.about__title,
+.bicycle__title {
+  font-size: 2rem;
+  width: fit-content;
+  margin-bottom: 50px;
+}
+.about__card {
+  margin: 0 auto;
+  max-width: 530px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+@media screen and (max-width: 600px) {
+  .about__card {
+    flex-direction: column;
+    max-width: 300px;
+  }
+}
+.about__img {
+  align-self: center;
+  margin-right: 20px;
+  border-radius: 50%;
+}
+.about__name,
+.bicycle__card-title {
+  padding: 10px 0px;
+  font-size: 1rem;
+}
+.about__text {
+  font-size: 0.95rem;
+}
+
+.bicycle {
+  margin-bottom: 100px;
+}
+.bicycle__list {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 10px;
+}
+@media screen and (max-width: 600px) {
+  .bicycle__list {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.bicycle__item {
+  flex: 1 1 30%;
+}
+.bicycle__img {
+  max-width: 100%;
+  display: block;
+}
+@media screen and (max-width: 600px) {
+  .bicycle__img {
+    flex: 1 1 95%;
+  }
+}
+.bicycle__card-title {
+  padding: 10px 0px;
+}
+.bicycle__text {
+  font-size: 0.95rem;
+}
