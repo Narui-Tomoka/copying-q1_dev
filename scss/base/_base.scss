@@ -1,24 +1,18 @@
 // reset的な要素やタグそのものにあてるスタイル
+@use "./_variables" as vars;
+
+* {
+  margin: 0;
+  padding: 0;
+}
 
 html {
-  font-size: 16px;
+  font-size: 100%; // remでフォントサイズを定義するときの基準
 }
 
 body {
-  margin: 0;
-}
-
-h1 {
-  margin: 0;
-}
-
-h3 {
-  margin: 0;
-}
-
-ul {
-  margin: 0;
-  padding: 0;
+  color: vars.$body-color;
+  font-size: 0.9rem; // htmlに指定したサイズの0.9倍（16*0.9=14.4px）
 }
 
 li {
@@ -26,10 +20,9 @@ li {
 }
 
 a {
-  color: #000;
   text-decoration: none;
 }
 
-p {
-  margin: 0;
+img {
+  max-width: 100%;
 }

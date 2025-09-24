@@ -1,9 +1,18 @@
 // innerなど、全体に共通で使用する補助的なユーティリティ
 @use "./variables" as vars;
-.inner {
-  max-width: vars.$inner-width;
-  padding: 0 3%;
-  margin: 0 auto;
+
+*,
+::after,
+::before {
+  background-repeat: no-repeat; // 繰り返す背景を使用しない場合は全体に指定しておく
+  box-sizing: inherit; // 必須レベルの設定なので全体に指定。inheritは子要素にも継承される
+}
+
+.wrapper {
+  max-width: vars.$wrapper-width;
+  padding: 0 4%;
+  margin: 0 auto 100px;
+  text-align: center;
 }
 
 .center {

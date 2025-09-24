@@ -1,7 +1,8 @@
 // 変数を定義・格納
 
+$body-color: #383e45;
 $header-padding: 8px 20px;
-$inner-width: 850px;
+$wrapper-width: 960px;
 $header-menu-size: 0.9rem;
 $header-bg-color: #fff;
 $header-color: #fff;
@@ -9,8 +10,8 @@ $logo-bg-color: #333;
 $keyvisual-area: 300px 0px;
 $section-title-size: 2rem;
 $text-size: 0.95rem;
-$section-margin: 100px;
-$card-padding: 10px 0px;
+$section-padding: 100px;
+$card-margin: 10px 0px;
 
 // メディアクエリ
 $sp-keyvisual-area: 460px 0px;

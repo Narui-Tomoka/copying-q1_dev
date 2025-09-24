@@ -2,7 +2,7 @@
 @use "../base/_variables" as vars;
 
 .header {
-  padding: vars.$header-padding;
+  margin: 0 auto;
   background-color: vars.$header-bg-color;
   &__menu {
     display: flex;
@@ -11,24 +11,27 @@
     justify-content: space-between;
   }
   &__logo {
-    font-size: 1.6rem;
-    font-weight: bold;
+    width: 120px;
+    line-height: 1px;
+    padding: 10px 0;
     &-text {
+      display: block;
       background-color: vars.$logo-bg-color;
       color: vars.$header-color;
     }
-    &-text {
-      padding: 0.1rem 1.2rem;
-    }
   }
   &__list {
+    padding: 10px 0;
     display: flex;
     flex-direction: row;
   }
   &__item {
-    padding: 10px 16px;
     font-size: vars.$header-menu-size;
     transition: opacity 0.1s ease;
+    margin-left: 30px;
+    &-link {
+      color: #24292e;
+    }
     &:hover {
       opacity: 0.7;
     }

@@ -2,13 +2,22 @@
 @use "../base/_variables" as vars;
 @use "../base/mixins" as mix;
 
+// .about,
+// .bicycle {
+//   padding-bottom: vars.$section-padding;
+// }
+
 .keyvisual {
-  margin-bottom: vars.$section-margin;
+  padding-bottom: 80px;
   &__img {
-    padding: vars.$keyvisual-area;
-    background: url(../img/1920x600.png) no-repeat center/cover;
+    width: 100%;
+    max-width: 1920px;
+    height: 600px;
+    object-fit: cover; // 画像の縦横比を維持し、余白が出ないように画像を引き伸ばす
     @include mix.mq(sp) {
-      padding: vars.$sp-keyvisual-area;
+      height: calc(
+        100vh - 60px
+      ); // header分を除いて画面サイズに関わらず全体に表示
     }
   }
 }
@@ -20,46 +29,44 @@
   display: block;
   width: 100%;
   height: 1px;
-  background-color: #000;
+  background-color: vars.$body-color;
 }
 
 .about {
-  margin-bottom: vars.$section-margin;
   &__title {
     font-size: vars.$section-title-size;
     width: fit-content;
-    margin-bottom: 50px;
+    margin-bottom: 60px;
     &::after {
       @extend %title-after;
     }
   }
   &__card {
     margin: 0 auto;
-    max-width: 530px;
     display: flex;
     flex-direction: row;
+    align-items: center;
     justify-content: center;
     @include mix.mq(sp) {
       flex-direction: column;
-      max-width: 300px;
     }
   }
   &__img {
     align-self: center;
-    margin-right: 20px;
+    margin-right: 30px;
     border-radius: 50%;
+    @include mix.mq(sp) {
+      margin-right: 0;
+    }
   }
   &__name {
-    padding: vars.$card-padding;
+    margin: vars.$card-margin;
     font-size: 1rem;
-  }
-  &__text {
-    font-size: vars.$text-size;
+    text-align: left;
   }
 }
 
 .bicycle {
-  margin-bottom: vars.$section-margin;
   &__title {
     @extend .about__title;
     &::after {
@@ -70,14 +77,17 @@
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    gap: 10px;
     @include mix.mq(sp) {
       flex-direction: column;
       align-items: center;
     }
   }
   &__item {
-    flex: 1 1 30%;
+    // flex: 1 1 30%;
+    @include mix.mq(sp) {
+      width: 100%;
+      margin-bottom: 30px;
+    }
   }
   &__img {
     max-width: 100%;
@@ -87,10 +97,7 @@
     }
   }
   &__card-title {
-    padding: vars.$card-padding;
-    @extend .about__name;
-  }
-  &__text {
-    font-size: vars.$text-size;
+    margin: vars.$card-margin;
+    font-size: 1rem;
   }
 }
