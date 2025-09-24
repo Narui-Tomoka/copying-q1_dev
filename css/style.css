@@ -1,3 +1,4 @@
+/* 使用した命名規則は「BEM」です */
 * {
   margin: 0;
   padding: 0;
@@ -100,7 +101,8 @@ img {
   }
 }
 
-.about__title::after, .bicycle__title::after {
+.about__title::after,
+.bicycle__title::after {
   content: "";
   display: block;
   width: 100%;
@@ -108,7 +110,8 @@ img {
   background-color: #383e45;
 }
 
-.about__title, .bicycle__title {
+.about__title,
+.bicycle__title {
   font-size: 2rem;
   width: fit-content;
   margin-bottom: 60px;
